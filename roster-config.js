@@ -918,21 +918,21 @@
         "images/bianca3.jpg"
       ]
            },
-    Athena: {
-      name: "Athena",
-      nationality: "Greece",
-      height: "167cm",
-      weight: "58kg",
-      age: 20,
-      cup: "D",
+    Cora: {
+      name: "Cora",
+      nationality: "Chinese",
+      height: "166cm",
+      weight: "47kg",
+      age: 19,
+      cup: "B",
       role: "Cute face and charmnig body",
-      description: "Friendly massage practitioner",
-      image: "images/athena.jpg",
+      description: "New to massage practitioner",
+      image: "images/cora.jpg",
       hoverImages: [
-        "images/athena1.jpg",
-        "images/athena2.jpg",
-        "images/athena3.jpg",
-        "images/athena4.jpg"
+        "images/cora1.jpg",
+        "images/cora2.jpg",
+        "images/cora3.jpg",
+        "images/cora4.jpg"
       ]
            },
     Vicky: {
@@ -1356,19 +1356,17 @@
       { name: "Sarah", morning: "10:00 AM – 9:00 PM" },
       { name: "Lucy", morning: "10:00 AM – 3:00 AM" },
       { name: "Wendy", morning: "12:00 PM – 8:00 PM" },
-      { name: "Melody", morning: "12:00 AM – 8:00 PM" },
       { name: "Lucky", afternoon: "8:00 PM – 3:00 AM" },
       { name: "Angelina", morning: "10:00 AM – 8:00 PM" },
-      { name: "Didi", morning: "6:00 PM – 11:00 PM" },
+      { name: "Didi", morning: "4:00 PM – 11:00 PM" },
       { name: "Andie", afternoon: "8:00 PM – 3:00 AM" }
      
     ],
     friday: [ 
       { name: "Domi", morning: "11:00 PM – 5:00 PM" },
-      { name: "Melody", morning: "6:00 PM – 1:00 AM" },
+      { name: "Cora", morning: "10:00 AM – 8:00 PM" },
       { name: "Lucy", afternoon: "8:00 AM – 3:00 AM" },
       { name: "Lucky", afternoon: "10:00 AM – 3:00 AM" },
-      { name: "Kim", morning: "11:00 PM – 5:00 PM" },
       { name: "Abby", afternoon: "8:00 PM – 3:00 AM" }
      
     ],
@@ -1377,14 +1375,12 @@
       { name: "Lucy", afternoon: "10:00 AM – 3:00 AM" },
       { name: "Sarah", morning: "5:00 AM – 10:00 PM" },
       { name: "Gigi", morning: "12:00 PM – 10:00 PM" },
-      { name: "Lucky", morning: "10:00 AM – 3:00 AM" },
-      { name: "Melody", morning: "12:00 PM – 6:00 PM" }
-     
+      { name: "Lucky", morning: "10:00 AM – 3:00 AM" }
+      
       
     ],
     sunday: [
       { name: "Sarah", morning: "10:00 AM – 9:00 PM" },
-      { name: "Melody", morning: "12:00 PM – 8:00 PM" },
       { name: "Lucy", afternoon: "10:00 AM – 3:00 AM" },
       { name: "Gigi", morning: "12:00 PM – 10:00 PM" },
       { name: "Lucky", morning: "10:00 AM – 3:00 AM" },
