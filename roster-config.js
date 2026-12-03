@@ -692,13 +692,13 @@
      },
     Monica: {
       name: "Monica",
-      nationality: "Chinese",
-      height: "164cm",
-      weight: "56 kg",
-      age: 24,
+      nationality: "Africa",
+      height: "173cm",
+      weight: "50 kg",
+      age: 19,
       cup: "C",
-      role: "super nice lady ",
-      description: "Charming Open minded Chinese ",
+      role: "super nice Model ",
+      description: "Charming Open minded Africa ",
       image: "images/monica.jpg",
       hoverImages: [
         "images/monica1.jpg",
@@ -1327,23 +1327,24 @@
   const weeklySchedule = {
     monday: [
       { name: "Mira", morning: "10:00 AM – 8:00 PM" },
-      { name: "Mizuki", morning: "1:00 PM – 8:00 PM" },
-      { name: "Chloe", afternoon: "12:00 PM – 6:00 PM" },
+      { name: "Chloe", afternoon: "10:00 AM – 7:00 PM" },
       { name: "Mimi", morning: "10:00 AM – 9:00 PM" },
+      { name: "Emily", afternoon: "10:00 AM – 3:00 AM" },
       { name: "Melody", morning: "12:00 AM – 8:00 PM" },
       { name: "Lucky", afternoon: "10:00 AM – 3:00 AM" }
     ],
     tuesday: [
-      { name: "Chloe", afternoon: "12:00 PM – 6:00 PM" },
-      { name: "Didi", morning: "6:00 PM – 11:00 PM" },
-      { name: "Lily", afternoon: "10:00 AM – 10:00 PM" },
-      { name: "Lucy", morning: "8:00 PM – 3:00 AM" },
+      { name: "Chloe", afternoon: "10:00 AM – 8:00 PM" },
+      { name: "Didi", morning: "4:00 PM – 11:00 PM" },
+      { name: "Emily", afternoon: "10:00 AM – 3:00 AM" },
+      { name: "Lucy", morning: "10:00 AM – 3:00 AM" },
       { name: "Lucky", afternoon: "10:00 AM – 3:00 AM" }
 
       
     ],
     wednesday: [
       { name: "Selina", morning: "1:00 PM – 9:00 PM" },
+      { name: "Lily", afternoon: "10:00 AM – 10:00 PM" },
       { name: "Angelina", morning: "10:00 AM – 8:00 PM" },
       { name: "Melody", morning: "12:00 AM – 8:00 PM" },
       { name: "Lucy", morning: "8:00 PM – 3:00 AM" },
@@ -1355,7 +1356,6 @@
     thursday: [
       { name: "Sarah", morning: "10:00 AM – 9:00 PM" },
       { name: "Lucy", morning: "10:00 AM – 3:00 AM" },
-      { name: "Wendy", morning: "12:00 PM – 8:00 PM" },
       { name: "Lucky", afternoon: "8:00 PM – 3:00 AM" },
       { name: "Angelina", morning: "10:00 AM – 8:00 PM" },
       { name: "Didi", morning: "4:00 PM – 11:00 PM" },
@@ -1363,16 +1363,18 @@
      
     ],
     friday: [ 
-      { name: "Domi", morning: "11:00 PM – 5:00 PM" },
-      { name: "Cora", morning: "10:00 AM – 8:00 PM" },
-      { name: "Lucy", afternoon: "8:00 AM – 3:00 AM" },
+      { name: "Emma", morning: "10:00 AM – 9:00 PM" },
+      { name: "Monica", morning: "3:00 PM – 3:00 PM" },
+      { name: "Lucy", afternoon: "10:00 AM – 3:00 AM" },
+      { name: "Emily", afternoon: "10:00 AM – 3:00 AM" },
       { name: "Lucky", afternoon: "10:00 AM – 3:00 AM" },
-      { name: "Abby", afternoon: "8:00 PM – 3:00 AM" }
+      { name: "Crystal", afternoon: "3:00 PM – 3:00 AM" }
      
     ],
     saturday: [
       { name: "Sofia", afternoon: "10:00 AM – 8:00 PM" },
       { name: "Lucy", afternoon: "10:00 AM – 3:00 AM" },
+      { name: "Emily", afternoon: "10:00 AM – 3:00 AM" },
       { name: "Sarah", morning: "5:00 AM – 10:00 PM" },
       { name: "Gigi", morning: "12:00 PM – 10:00 PM" },
       { name: "Lucky", morning: "10:00 AM – 3:00 AM" }
@@ -1381,6 +1383,7 @@
     ],
     sunday: [
       { name: "Sarah", morning: "10:00 AM – 9:00 PM" },
+      { name: "Emily", afternoon: "10:00 AM – 3:00 AM" },
       { name: "Lucy", afternoon: "10:00 AM – 3:00 AM" },
       { name: "Gigi", morning: "12:00 PM – 10:00 PM" },
       { name: "Lucky", morning: "10:00 AM – 3:00 AM" },
