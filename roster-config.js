@@ -1364,11 +1364,12 @@
     ],
     friday: [ 
       { name: "Emma", morning: "10:00 AM – 9:00 PM" },
-      { name: "Monica", morning: "3:00 PM – 3:00 PM" },
+      { name: "Monica", morning: "7:00 PM – 3:00 PM" },
+      { name: "Enaya", afternoon: "11:00 AM – 5:00 PM" },
       { name: "Lucy", afternoon: "10:00 AM – 3:00 AM" },
       { name: "Emily", afternoon: "10:00 AM – 3:00 AM" },
       { name: "Lucky", afternoon: "10:00 AM – 3:00 AM" },
-      { name: "Crystal", afternoon: "3:00 PM – 3:00 AM" }
+      { name: "Crystal", afternoon: "7:00 PM – 3:00 AM" }
      
     ],
     saturday: [
