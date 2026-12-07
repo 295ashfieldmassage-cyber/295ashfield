@@ -1053,21 +1053,21 @@
           ]
 
     },
-    Sugar: {
-      name: "Sugar",
-      nationality: "Cambodia",
-      height: "163 cm",
-      weight: "53kg",
-      age: 23,
+    Amy: {
+      name: "Amy",
+      nationality: "Chinese",
+      height: "165cm",
+      weight: "57kg",
+      age: 25,
       cup: "D",
       role: "Open minded friendly girl",
       description: "Friendly massage practitioner",
-      image: "images/sugar.jpg",
+      image: "images/amy.jpg",
       hoverImages: [
-        "images/sugar1.jpg",
-        "images/sugar2.jpg",
-        "images/sugar3.jpg",
-        "images/sugar4.jpg"
+        "images/amy1.jpg",
+        "images/amy2.jpg",
+        "images/amy3.jpg",
+        "images/amy4.jpg"
           ]
 
           },
@@ -1330,25 +1330,24 @@
       { name: "Chloe", afternoon: "10:00 AM – 7:00 PM" },
       { name: "Mimi", morning: "10:00 AM – 9:00 PM" },
       { name: "Emily", afternoon: "10:00 AM – 3:00 AM" },
-      { name: "Melody", morning: "12:00 AM – 8:00 PM" },
-      { name: "Lucky", afternoon: "10:00 AM – 3:00 AM" }
+      { name: "Lucy", afternoon: "10:00 AM – 3:00 AM" }
     ],
     tuesday: [
       { name: "Chloe", afternoon: "10:00 AM – 8:00 PM" },
+      { name: "Amy", afternoon: "12:00 PM – 10:00 PM" },
       { name: "Didi", morning: "4:00 PM – 11:00 PM" },
       { name: "Emily", afternoon: "10:00 AM – 3:00 AM" },
       { name: "Lucy", morning: "10:00 AM – 3:00 AM" },
-      { name: "Lucky", afternoon: "10:00 AM – 3:00 AM" }
-
+      { name: "Melody", morning: "11:00 AM – 4:00 PM" }
       
     ],
     wednesday: [
-      { name: "Selina", morning: "1:00 PM – 9:00 PM" },
+      { name: "Emily", afternoon: "10:00 AM – 3:00 AM" },
       { name: "Lily", afternoon: "10:00 AM – 10:00 PM" },
       { name: "Angelina", morning: "10:00 AM – 8:00 PM" },
-      { name: "Melody", morning: "12:00 AM – 8:00 PM" },
+      { name: "Melody", morning: "12:00 PM – 6:00 PM" },
       { name: "Lucy", morning: "8:00 PM – 3:00 AM" },
-      { name: "Andie", afternoon: "8:00 PM – 3:00 AM" }
+      { name: "Andie", afternoon: "6:00 PM – 3:00 AM" }
 
 
    
@@ -1356,28 +1355,24 @@
     thursday: [
       { name: "Sarah", morning: "10:00 AM – 9:00 PM" },
       { name: "Lucy", morning: "10:00 AM – 3:00 AM" },
-      { name: "Lucky", afternoon: "8:00 PM – 3:00 AM" },
+      { name: "Emily", afternoon: "10:00 AM – 3:00 AM" },
       { name: "Angelina", morning: "10:00 AM – 8:00 PM" },
-      { name: "Didi", morning: "4:00 PM – 11:00 PM" },
-      { name: "Andie", afternoon: "8:00 PM – 3:00 AM" }
+      { name: "Gigi", morning: "12:00 PM – 10:00 PM" },
+      { name: "Melody", morning: "12:00 PM – 6:00 PM" }
      
     ],
     friday: [ 
       { name: "Emma", morning: "10:00 AM – 9:00 PM" },
       { name: "Monica", morning: "7:00 PM – 3:00 PM" },
-      { name: "Enaya", afternoon: "11:00 AM – 5:00 PM" },
-      { name: "Lucy", afternoon: "10:00 AM – 3:00 AM" },
+      { name: "Lucy", afternoon: "10:00 AM – 12:00 AM" },
       { name: "Emily", afternoon: "10:00 AM – 3:00 AM" },
-      { name: "Lucky", afternoon: "10:00 AM – 3:00 AM" },
-      { name: "Crystal", afternoon: "7:00 PM – 3:00 AM" }
-     
+      { name: "Lucky", afternoon: "12:00 AM – 3:00 AM" },
+      { name: "Melody", morning: "12:00 PM – 6:00 PM" }
     ],
     saturday: [
       { name: "Sofia", afternoon: "10:00 AM – 8:00 PM" },
-      { name: "Lucy", afternoon: "10:00 AM – 3:00 AM" },
       { name: "Emily", afternoon: "10:00 AM – 3:00 AM" },
       { name: "Sarah", morning: "5:00 AM – 10:00 PM" },
-      { name: "Gigi", morning: "12:00 PM – 10:00 PM" },
       { name: "Lucky", morning: "10:00 AM – 3:00 AM" }
       
       
@@ -1385,10 +1380,8 @@
     sunday: [
       { name: "Sarah", morning: "10:00 AM – 9:00 PM" },
       { name: "Emily", afternoon: "10:00 AM – 3:00 AM" },
-      { name: "Lucy", afternoon: "10:00 AM – 3:00 AM" },
       { name: "Gigi", morning: "12:00 PM – 10:00 PM" },
-      { name: "Lucky", morning: "10:00 AM – 3:00 AM" },
-      { name: "Angelina", morning: "10:00 AM – 8:00 PM" }
+      { name: "Lucky", morning: "10:00 AM – 3:00 AM" }
       
       
      
@@ -1405,7 +1398,7 @@
 
   window.ROSTER_PROFILES = profiles;
   window.WEEKLY_ROSTER = {
-    dateRange: "30th Nov– 6th Dec 2026",
+    dateRange: "7th Dec– 13th Dec 2026",
     address: "295 Liverpool Road, Ashfield NSW 2131",
     days
   };
