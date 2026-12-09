@@ -1352,12 +1352,11 @@
     ],
     thursday: [
       { name: "Sarah", morning: "10:00 AM – 9:00 PM" },
-      { name: "Lucy", morning: "10:00 AM – 10:00 PM" },
+      { name: "Lucky", afternoon: "10:00 AM – 3:00 AM" },
       { name: "Emily", afternoon: "10:00 AM – 3:00 AM" },
       { name: "Angelina", morning: "10:00 AM – 8:00 PM" },
       { name: "Gigi", morning: "12:00 PM – 10:00 PM" },
       { name: "Melody", morning: "12:00 PM – 6:00 PM" },
-      { name: "Lucky", afternoon: "10:00 PM – 3:00 AM" },
       { name: "Andie", afternoon: "6:00 PM – 3:00 AM" }
 
      
