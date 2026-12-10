@@ -1287,6 +1287,23 @@
           ]
 
     },
+    Nicloe: {
+      name: "Nicloe",
+      nationality: "Australian",
+      height: "167 cm",
+      weight: "58kg",
+      age: 27,
+      cup: "D",
+      role: "Amazing Australian girl",
+      description: "Open minded service",
+      image: "images/nicloe.jpg",
+      hoverImages: [
+        "images/nicloe1.jpg",
+        "images/nicloe2.jpg",
+       
+          ]
+
+    },
     Emily: {
       name: "Emily",
       nationality: "Chinese",
@@ -1354,7 +1371,7 @@
       { name: "Sarah", morning: "10:00 AM – 9:00 PM" },
       { name: "Lucky", afternoon: "10:00 AM – 3:00 AM" },
       { name: "Emily", afternoon: "10:00 AM – 3:00 AM" },
-      { name: "Angelina", morning: "10:00 AM – 8:00 PM" },
+      { name: "Didi", morning: "4:00 PM – 10:00 PM" },
       { name: "Gigi", morning: "12:00 PM – 10:00 PM" },
       { name: "Melody", morning: "12:00 PM – 6:00 PM" },
       { name: "Andie", afternoon: "6:00 PM – 3:00 AM" }
@@ -1364,7 +1381,9 @@
     friday: [ 
       { name: "Emma", morning: "10:00 AM – 9:00 PM" },
       { name: "Xixi", morning: "10:00 AM – 10:00 PM" },
+      { name: "Kim", morning: "11:00 AM – 5:00 PM" },
       { name: "Emily", afternoon: "10:00 AM – 3:00 AM" },
+      { name: "Nicloe", afternoon: "10:00 AM – 3:00 PM" },
       { name: "Lucky", afternoon: "10:00 AM – 3:00 AM" },
       { name: "Melody", morning: "12:00 PM – 6:00 PM" }
     ],
