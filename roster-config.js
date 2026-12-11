@@ -1378,6 +1378,7 @@
     ],
     friday: [ 
       { name: "Emma", morning: "10:00 AM – 9:00 PM" },
+      { name: "Crystal", afternoon: "8:00 PM – 3:00 AM" },
       { name: "Kim", morning: "11:00 AM – 5:00 PM" },
       { name: "Emily", afternoon: "10:00 AM – 3:00 AM" },
       { name: "Dolly", afternoon: "8:00 PM – 3:00 PM" },
@@ -1389,6 +1390,7 @@
       { name: "Sofia", afternoon: "10:00 AM – 8:00 PM" },
       { name: "Emily", afternoon: "10:00 AM – 3:00 AM" },
       { name: "Sarah", morning: "5:00 AM – 10:00 PM" },
+      { name: "Crystal", afternoon: "8:00 PM – 3:00 AM" },
       { name: "Lucky", morning: "10:00 AM – 3:00 AM" }
       
       
@@ -1397,6 +1399,7 @@
       { name: "Dolly", afternoon: "1:00 PM – 3:00 PM" },
       { name: "Emily", afternoon: "10:00 AM – 3:00 AM" },
       { name: "Gigi", morning: "12:00 PM – 10:00 PM" },
+      { name: "Crystal", afternoon: "8:00 PM – 3:00 AM" },
       { name: "Lucky", morning: "10:00 AM – 3:00 AM" }
       
       
