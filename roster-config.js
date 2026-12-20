@@ -103,7 +103,10 @@
       description: "Cute Filipino team member",
       image: "images/sofia.jpg",
       hoverImages: [
-        "images/sofia1.jpg"
+        "images/sofia1.jpg",
+        "images/sofia2.jpg",
+        "images/sofia3.jpg",
+        "images/sofia4.jpg"
       ]
     },
     Ayumi: {
