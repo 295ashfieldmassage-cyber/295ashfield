@@ -820,20 +820,20 @@
         "images/anglina3.jpg"
       ]
      },
-    Tina: {
-      name: "Tina",
-      nationality: "Chinese",
-      height: "164cm",
-      weight: "60 kg",
+    Kama: {
+      name: "Kama",
+      nationality: "Spain",
+      height: "167cm",
+      weight: "53kg",
       age: 26,
       cup: "D",
       role: "More fun more playful",
       description: "Friendly massage practitioner",
-      image: "images/tina.jpg",
+      image: "images/kama.jpg",
       hoverImages: [
-        "images/tina1.jpg",
-        "images/tina2.jpg",
-        "images/tina3.jpg"
+        "images/kama1.jpg",
+        "images/kama2.jpg",
+        "images/kama3.jpg"
       ]
        },
     Apple: {
@@ -918,21 +918,21 @@
         "images/bianca3.jpg"
       ]
            },
-    Cora: {
-      name: "Cora",
+    Nina: {
+      name: "Nina",
       nationality: "Chinese",
       height: "166cm",
-      weight: "47kg",
-      age: 19,
+      weight: "45kg",
+      age: 29,
       cup: "B",
-      role: "Cute face and charmnig body",
-      description: "New to massage practitioner",
-      image: "images/cora.jpg",
+      role: "More playful More fun",
+      description: "Open minded",
+      image: "images/nina.jpg",
       hoverImages: [
-        "images/cora1.jpg",
-        "images/cora2.jpg",
-        "images/cora3.jpg",
-        "images/cora4.jpg"
+        "images/nina1.jpg",
+        "images/nina2.jpg",
+        "images/nina3.jpg",
+        "images/nina4.jpg"
       ]
            },
     Vicky: {
@@ -1197,6 +1197,25 @@
           ]
 
     },
+
+    kama: {
+      name: "kama",
+      nationality: "Spain",
+      height: "167 cm",
+      weight: "54kg",
+      age: 25,
+      cup: "C",
+      role: "More fun Spain",
+      description: "Friendly massage practitioner",
+      image: "images/kama.jpg",
+      hoverImages: [
+        "images/kama1.jpg",
+        "images/kama2.jpg",
+        "images/kama3.jpg",
+        "images/kama4.jpg"
+          ]
+
+    },
     Dolly: {
       name: "Dolly",
       nationality: "Nepal",
@@ -1282,24 +1301,41 @@
       image: "images/gigi.jpg",
       hoverImages: [
         "images/gigi1.jpg",
-        "images/gigi2.jpg",
+        "images/gigi2.jpg"
+       
+          ]
+
+     },
+    Stella: {
+      name: "Stella",
+      nationality: "Chinese",
+      height: "164 cm",
+      weight: "46kg",
+      age: 24,
+      cup: "D",
+      role: "Amazing Chinese girl",
+      description: "More fun more palyful",
+      image: "images/stella.jpg",
+      hoverImages: [
+        "images/stella1.jpg",
+        "images/stella2.jpg"
        
           ]
 
     },
     Nicloe: {
       name: "Nicloe",
-      nationality: "Australian",
+      nationality: "Chinese",
       height: "167 cm",
-      weight: "58kg",
-      age: 27,
+      weight: "56kg",
+      age: 25,
       cup: "D",
-      role: "Amazing Australian girl",
+      role: "Amazing Chinese girl",
       description: "Open minded service",
       image: "images/nicloe.jpg",
       hoverImages: [
         "images/nicloe1.jpg",
-        "images/nicloe2.jpg",
+        "images/nicloe2.jpg"
        
           ]
 
@@ -1343,25 +1379,29 @@
   // 如果当天没有某一个时段，请填写空字符串，例如：afternoon: ""。
   const weeklySchedule = {
     monday: [
-      { name: "Chloe", afternoon: "10:00 AM – 7:00 PM" },
+      { name: "Stella", afternoon: "10:00 AM – 3:00 AM" },
+      { name: "Nicloe", morning: "10:00 AM – 3:00 AM" },
       { name: "Mimi", morning: "10:00 AM – 9:00 PM" },
-      { name: "Emily", afternoon: "10:00 AM – 3:00 AM" },
-      { name: "Lucky", afternoon: "10:00 AM – 3:00 AM" }
+      { name: "Nina", morning: "10:00 AM – 10:00 PM" },
+      { name: "Gigi", afternoon: "12:00 PM – 10:00 PM" },
+      { name: "Lucy", afternoon: "10:00 AM – 3:00 AM" }
     ],
     tuesday: [
-      { name: "Didi", morning: "4:00 PM – 11:00 PM" },
-      { name: "Emily", afternoon: "10:00 AM – 3:00 AM" },
+      { name: "Didi", morning: "3:00 PM – 11:00 PM" },
+      { name: "kama", morning: "12:00 PM – 3:00 AM" },
+      { name: "Stella", afternoon: "10:00 AM – 3:00 AM" },
+      { name: "Nicloe", morning: "10:00 AM – 3:00 AM" },
+      { name: "Nina", morning: "10:00 AM – 10:00 PM" },
       { name: "Lucky", morning: "10:00 AM – 3:00 AM" },
       { name: "Tia", morning: "11:00 AM – 8:00 PM" }
       
     ],
     wednesday: [
       { name: "Belinda", afternoon: "10:00 AM – 10:00 PM" },
-      { name: "Melody", morning: "1:00 PM – 6:00 PM" },
-      { name: "Enaya", morning: "11:00 AM – 4:00 PM" },
-      { name: "Angelina", morning: "10:00 AM – 8:00 PM" },
+      { name: "Gigi", afternoon: "12:00 PM – 10:00 PM" },
+      { name: "Stella", afternoon: "10:00 AM – 3:00 AM" },
       { name: "Lucky", morning: "10:00 AM – 3:00 AM" },
-      { name: "Tia", morning: "11:00 AM – 8:00 PM" },
+      { name: "Nina", morning: "10:00 AM – 10:00 PM" },
       { name: "Andie", afternoon: "6:00 PM – 3:00 AM" }
 
 
@@ -1370,10 +1410,10 @@
     thursday: [
       { name: "Sarah", morning: "10:00 AM – 9:00 PM" },
       { name: "Belinda", afternoon: "10:00 AM – 10:00 PM" },
+      { name: "kama", morning: "12:00 PM – 3:00 AM" },
+      { name: "Stella", afternoon: "10:00 AM – 3:00 AM" },
       { name: "Lucky", afternoon: "10:00 AM – 3:00 AM" },
-      { name: "Didi", morning: "4:00 PM – 10:00 PM" },
-      { name: "Melody", morning: "12:00 PM – 6:00 PM" },
-      { name: "Tia", morning: "11:00 AM – 8:00 PM" },
+      { name: "Nina", morning: "10:00 AM – 10:00 PM" },
       { name: "Andie", afternoon: "6:00 PM – 3:00 AM" }
 
      
@@ -1381,16 +1421,19 @@
     friday: [ 
       { name: "Emma", morning: "10:00 AM – 9:00 PM" },
       { name: "Domi", morning: "11:00 AM – 5:00 PM" },
-      { name: "Lucy", afternoon: "10:00 AM – 3:00 AM" },
-      { name: "Angelina", morning: "10:00 AM – 8:00 PM" },
-      { name: "Tia", morning: "11:00 AM – 8:00 PM" },
-      { name: "Melody", morning: "12:00 PM – 6:00 PM" }
+      { name: "Stella", afternoon: "10:00 AM – 3:00 AM" },
+      { name: "Lucky", afternoon: "10:00 AM – 3:00 AM" },
+      { name: "Nina", morning: "10:00 AM – 10:00 PM" },
+      { name: "Lucy", afternoon: "10:00 AM – 3:00 AM" }
+      
     ],
     saturday: [
       { name: "Sofia", afternoon: "10:00 AM – 8:00 PM" },
       { name: "Gigi", morning: "12:00 PM – 10:00 PM" },
       { name: "Sarah", morning: "5:00 AM – 10:00 PM" },
-      { name: "Crystal", afternoon: "8:00 PM – 3:00 AM" },
+      { name: "Stella", afternoon: "10:00 AM – 3:00 AM" },
+      { name: "kama", morning: "12:00 PM – 3:00 AM" },
+      { name: "Nina", morning: "10:00 AM – 10:00 PM" },
       { name: "Tia", morning: "11:00 AM – 8:00 PM" },
       { name: "Lucy", morning: "10:00 AM – 3:00 AM" }
       
@@ -1399,6 +1442,8 @@
     sunday: [
       { name: "Sarah", morning: "10:00 AM – 9:00 PM" },
       { name: "Gigi", morning: "12:00 PM – 10:00 PM" },
+      { name: "Nina", morning: "10:00 AM – 10:00 PM" },
+      { name: "Stella", afternoon: "10:00 AM – 3:00 AM" },
       { name: "Crystal", afternoon: "8:00 PM – 3:00 AM" },
       { name: "Lucy", morning: "10:00 AM – 3:00 AM" }
       
@@ -1417,7 +1462,7 @@
 
   window.ROSTER_PROFILES = profiles;
   window.WEEKLY_ROSTER = {
-    dateRange: "14th Dec– 20th Dec 2026",
+    dateRange: "20th Dec– 27th Dec 2026",
     address: "295 Liverpool Road, Ashfield NSW 2131",
     days
   };
