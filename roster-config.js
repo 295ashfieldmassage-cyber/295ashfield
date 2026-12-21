@@ -1326,8 +1326,8 @@
           ]
 
     },
-    Nicloe: {
-      name: "Nicloe",
+    Coco: {
+      name: "Coco",
       nationality: "Chinese",
       height: "167 cm",
       weight: "56kg",
@@ -1335,10 +1335,10 @@
       cup: "D",
       role: "Amazing Chinese girl",
       description: "Open minded service",
-      image: "images/nicloe.jpg",
+      image: "images/coco.jpg",
       hoverImages: [
-        "images/nicloe1.jpg",
-        "images/nicloe2.jpg"
+        "images/coco1.jpg",
+        "images/coco2.jpg"
        
           ]
 
@@ -1383,7 +1383,7 @@
   const weeklySchedule = {
     monday: [
       { name: "Stella", afternoon: "10:00 AM – 3:00 AM" },
-      { name: "Nicloe", morning: "10:00 AM – 3:00 AM" },
+      { name: "Coco", morning: "10:00 AM – 3:00 AM" },
       { name: "Mimi", morning: "10:00 AM – 9:00 PM" },
       { name: "Nina", morning: "10:00 AM – 10:00 PM" },
       { name: "Gigi", afternoon: "12:00 PM – 10:00 PM" },
@@ -1393,7 +1393,7 @@
       { name: "Didi", morning: "3:00 PM – 11:00 PM" },
       { name: "kama", morning: "12:00 PM – 3:00 AM" },
       { name: "Stella", afternoon: "10:00 AM – 3:00 AM" },
-      { name: "Nicloe", morning: "10:00 AM – 3:00 AM" },
+      { name: "Coco", morning: "10:00 AM – 3:00 AM" },
       { name: "Nina", morning: "10:00 AM – 10:00 PM" },
       { name: "Lucky", morning: "10:00 AM – 3:00 AM" },
       { name: "Tia", morning: "11:00 AM – 8:00 PM" }
@@ -1402,7 +1402,6 @@
     wednesday: [
       { name: "Belinda", afternoon: "10:00 AM – 10:00 PM" },
       { name: "Gigi", afternoon: "12:00 PM – 10:00 PM" },
-      { name: "Stella", afternoon: "10:00 AM – 3:00 AM" },
       { name: "Lucky", morning: "10:00 AM – 3:00 AM" },
       { name: "Nina", morning: "10:00 AM – 10:00 PM" },
       { name: "Andie", afternoon: "6:00 PM – 3:00 AM" }
@@ -1414,7 +1413,6 @@
       { name: "Sarah", morning: "10:00 AM – 9:00 PM" },
       { name: "Belinda", afternoon: "10:00 AM – 10:00 PM" },
       { name: "kama", morning: "12:00 PM – 3:00 AM" },
-      { name: "Stella", afternoon: "10:00 AM – 3:00 AM" },
       { name: "Lucky", afternoon: "10:00 AM – 3:00 AM" },
       { name: "Nina", morning: "10:00 AM – 10:00 PM" },
       { name: "Andie", afternoon: "6:00 PM – 3:00 AM" }
@@ -1424,7 +1422,6 @@
     friday: [ 
       { name: "Emma", morning: "10:00 AM – 9:00 PM" },
       { name: "Domi", morning: "11:00 AM – 5:00 PM" },
-      { name: "Stella", afternoon: "10:00 AM – 3:00 AM" },
       { name: "Lucky", afternoon: "10:00 AM – 3:00 AM" },
       { name: "Nina", morning: "10:00 AM – 10:00 PM" },
       { name: "Lucy", afternoon: "10:00 AM – 3:00 AM" }
