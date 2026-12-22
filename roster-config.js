@@ -1401,6 +1401,7 @@
     ],
     wednesday: [
       { name: "Belinda", afternoon: "10:00 AM – 10:00 PM" },
+      { name: "Didi", morning: "4:00 PM – 11:00 PM" },
       { name: "Gigi", afternoon: "12:00 PM – 10:00 PM" },
       { name: "Lucky", morning: "10:00 AM – 3:00 AM" },
       { name: "Nina", morning: "10:00 AM – 10:00 PM" },
@@ -1410,7 +1411,6 @@
    
     ],
     thursday: [
-      { name: "Sarah", morning: "10:00 AM – 9:00 PM" },
       { name: "Belinda", afternoon: "10:00 AM – 10:00 PM" },
       { name: "kama", morning: "12:00 PM – 3:00 AM" },
       { name: "Lucky", afternoon: "10:00 AM – 3:00 AM" },
@@ -1421,6 +1421,7 @@
     ],
     friday: [ 
       { name: "Emma", morning: "10:00 AM – 9:00 PM" },
+      { name: "Gigi", morning: "12:00 PM – 10:00 PM" },
       { name: "Domi", morning: "11:00 AM – 5:00 PM" },
       { name: "Lucky", afternoon: "10:00 AM – 3:00 AM" },
       { name: "Nina", morning: "10:00 AM – 10:00 PM" },
@@ -1429,8 +1430,7 @@
     ],
     saturday: [
       { name: "Sofia", afternoon: "10:00 AM – 8:00 PM" },
-      { name: "Gigi", morning: "12:00 PM – 10:00 PM" },
-      { name: "Sarah", morning: "5:00 AM – 10:00 PM" },
+      { name: "Sarah", morning: "4:00 PM – 10:00 PM" },
       { name: "Stella", afternoon: "10:00 AM – 3:00 AM" },
       { name: "kama", morning: "12:00 PM – 3:00 AM" },
       { name: "Nina", morning: "10:00 AM – 10:00 PM" },
@@ -1444,7 +1444,6 @@
       { name: "Gigi", morning: "12:00 PM – 10:00 PM" },
       { name: "Nina", morning: "10:00 AM – 10:00 PM" },
       { name: "Stella", afternoon: "10:00 AM – 3:00 AM" },
-      { name: "Crystal", afternoon: "8:00 PM – 3:00 AM" },
       { name: "Lucy", morning: "10:00 AM – 3:00 AM" }
       
       
