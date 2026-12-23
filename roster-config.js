@@ -684,14 +684,19 @@
     },
     Mia: {
       name: "Mia",
-      nationality: "Chinese",
-      height: "172 cm",
-      weight: "55 kg",
-      age: 21,
-      cup: "D",
+      nationality: "Jap mix Europe",
+      height: "170 cm",
+      weight: "53kg",
+      age: 20,
+      cup: "C",
       role: "super model ",
-      description: "Charming young Chinese ",
-      
+      description: "Charming young Jap mix Europe ",
+      image: "images/mia.jpg",
+      hoverImages: [
+        "images/mia1.jpg",
+        "images/mia2.jpg",
+        "images/mia3.jpg"
+       ]
      },
     Monica: {
       name: "Monica",
@@ -1038,21 +1043,21 @@
           ]
 
     },
-    Belinda: {
-      name: "Belinda",
-      nationality: "Chinese",
+    Nana: {
+      name: "Nana",
+      nationality: "Japanese",
       height: "167 cm",
-      weight: "45kg",
-      age: 20,
-      cup: "C",
-      role: "Sexy Charming friendly girl",
+      weight: "57kg",
+      age: 29,
+      cup: "D",
+      role: "Sexy Charming friendly Japanese girl",
       description: "Friendly massage practitioner",
-      image: "images/belinda.jpg",
+      image: "images/nana.jpg",
       hoverImages: [
-        "images/belinda1.jpg",
-        "images/belinda2.jpg",
-        "images/belinda3.jpg",
-        "images/belinda4.jpg"
+        "images/nana1.jpg",
+        "images/nana2.jpg",
+        "images/nana3.jpg",
+        "images/nana4.jpg"
           ]
 
     },
@@ -1236,21 +1241,21 @@
         "images/dolly4.jpg"
           ]
     },
-    Alice: {
-      name: "Alice",
-      nationality: "Chinese",
-      height: "162 cm",
-      weight: "46kg",
-      age: 26,
-      cup: "C",
-      role: "Amazing Chinese girl",
+    Regina: {
+      name: "Regina",
+      nationality: "Colombian",
+      height: "163 cm",
+      weight: "56kg",
+      age: 20,
+      cup: "D",
+      role: "Amazing Cute young Colombian girl",
       description: "Friendly massage practitioner",
-      image: "images/alice.jpg",
+      image: "images/regina.jpg",
       hoverImages: [
-        "images/alice1.jpg",
-        "images/alice2.jpg",
-        "images/alice3.jpg",
-        "images/alice4.jpg"
+        "images/regina1.jpg",
+        "images/regina2.jpg",
+        "images/regina3.jpg",
+        "images/regina4.jpg"
           ]
 
     },
@@ -1400,7 +1405,7 @@
       
     ],
     wednesday: [
-      { name: "Belinda", afternoon: "10:00 AM – 10:00 PM" },
+      { name: "Regina", afternoon: "8:00 PM – 3:00 AM" },
       { name: "Didi", morning: "4:00 PM – 11:00 PM" },
       { name: "Gigi", afternoon: "12:00 PM – 10:00 PM" },
       { name: "Lucky", morning: "10:00 AM – 3:00 AM" },
@@ -1411,10 +1416,11 @@
    
     ],
     thursday: [
-      { name: "Belinda", afternoon: "10:00 AM – 10:00 PM" },
       { name: "kama", morning: "12:00 PM – 3:00 AM" },
+      { name: "Mia", morning: "11:00 AM – 7:00 PM" },
       { name: "Lucky", afternoon: "10:00 AM – 3:00 AM" },
-      { name: "Nina", morning: "10:00 AM – 10:00 PM" },
+      { name: "Nana", morning: "10:00 AM – 10:00 PM" },
+      { name: "Regina", afternoon: "8:00 PM – 3:00 AM" },
       { name: "Andie", afternoon: "6:00 PM – 3:00 AM" }
 
      
@@ -1422,8 +1428,8 @@
     friday: [ 
       { name: "Emma", morning: "10:00 AM – 9:00 PM" },
       { name: "Gigi", morning: "12:00 PM – 10:00 PM" },
-      { name: "Domi", morning: "11:00 AM – 5:00 PM" },
       { name: "Lucky", afternoon: "10:00 AM – 3:00 AM" },
+      { name: "Nana", morning: "10:00 AM – 10:00 PM" },
       { name: "Nina", morning: "10:00 AM – 10:00 PM" },
       { name: "Lucy", afternoon: "10:00 AM – 3:00 AM" }
       
@@ -1434,7 +1440,8 @@
       { name: "Stella", afternoon: "10:00 AM – 3:00 AM" },
       { name: "kama", morning: "12:00 PM – 3:00 AM" },
       { name: "Nina", morning: "10:00 AM – 10:00 PM" },
-      { name: "Tia", morning: "11:00 AM – 8:00 PM" },
+      { name: "Nana", morning: "10:00 AM – 10:00 PM" },
+      { name: "Didi", morning: "4:00 PM – 11:00 PM" },
       { name: "Lucy", morning: "10:00 AM – 3:00 AM" }
       
       
@@ -1443,6 +1450,7 @@
       { name: "Sarah", morning: "10:00 AM – 9:00 PM" },
       { name: "Gigi", morning: "12:00 PM – 10:00 PM" },
       { name: "Nina", morning: "10:00 AM – 10:00 PM" },
+      { name: "Nana", morning: "10:00 AM – 10:00 PM" },
       { name: "Stella", afternoon: "10:00 AM – 3:00 AM" },
       { name: "Lucy", morning: "10:00 AM – 3:00 AM" }
       
