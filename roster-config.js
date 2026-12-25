@@ -695,7 +695,8 @@
       hoverImages: [
         "images/mia1.jpg",
         "images/mia2.jpg",
-        "images/mia3.jpg"
+        "images/mia3.jpg",
+        "images/mia4.jpg"
        ]
      },
     Monica: {
@@ -1388,20 +1389,20 @@
   const weeklySchedule = {
     monday: [
       { name: "Stella", afternoon: "10:00 AM – 3:00 AM" },
-      { name: "Coco", morning: "10:00 AM – 3:00 AM" },
       { name: "Mimi", morning: "10:00 AM – 9:00 PM" },
       { name: "Nina", morning: "10:00 AM – 10:00 PM" },
-      { name: "Gigi", afternoon: "12:00 PM – 10:00 PM" },
-      { name: "Lucy", afternoon: "10:00 AM – 3:00 AM" }
+      { name: "Nana", morning: "10:00 AM – 3:00 AM" },
+      { name: "Lucy", afternoon: "10:00 AM – 3:00 AM" },
+      { name: "Regina", afternoon: "8:00 PM – 3:00 AM" }
     ],
     tuesday: [
       { name: "Didi", morning: "3:00 PM – 11:00 PM" },
       { name: "kama", morning: "12:00 PM – 3:00 AM" },
       { name: "Stella", afternoon: "10:00 AM – 3:00 AM" },
-      { name: "Coco", morning: "10:00 AM – 3:00 AM" },
       { name: "Nina", morning: "10:00 AM – 10:00 PM" },
+      { name: "Nana", morning: "10:00 AM – 3:00 AM" },
       { name: "Lucky", morning: "10:00 AM – 3:00 AM" },
-      { name: "Tia", morning: "11:00 AM – 8:00 PM" }
+      { name: "Regina", afternoon: "8:00 PM – 3:00 AM" }
       
     ],
     wednesday: [
@@ -1410,13 +1411,15 @@
       { name: "Gigi", afternoon: "12:00 PM – 10:00 PM" },
       { name: "Lucky", morning: "10:00 AM – 3:00 AM" },
       { name: "Nina", morning: "10:00 AM – 10:00 PM" },
+      { name: "Nana", morning: "10:00 AM – 3:00 AM" },
       { name: "Andie", afternoon: "6:00 PM – 3:00 AM" }
 
 
    
     ],
     thursday: [
-      { name: "kama", morning: "12:00 PM – 3:00 AM" },
+      { name: "Sarah", morning: "10:00 AM – 9:00 PM" },
+      { name: "Gigi", morning: "12:00 PM – 10:00 PM" },
       { name: "Mia", morning: "11:00 AM – 7:00 PM" },
       { name: "Lucky", afternoon: "10:00 AM – 3:00 AM" },
       { name: "Nana", morning: "10:00 AM – 10:00 PM" },
@@ -1427,7 +1430,7 @@
     ],
     friday: [ 
       { name: "Emma", morning: "10:00 AM – 9:00 PM" },
-      { name: "Gigi", morning: "12:00 PM – 10:00 PM" },
+      { name: "Gigi", morning: "4:00 PM – 10:00 PM" },
       { name: "Lucky", afternoon: "10:00 AM – 3:00 AM" },
       { name: "Nana", morning: "10:00 AM – 10:00 PM" },
       { name: "Nina", morning: "10:00 AM – 10:00 PM" },
@@ -1435,12 +1438,12 @@
       
     ],
     saturday: [
+      { name: "Wendy", morning: "12:00 PM – 8:00 PM" },
       { name: "Sofia", afternoon: "10:00 AM – 8:00 PM" },
       { name: "Sarah", morning: "4:00 PM – 10:00 PM" },
       { name: "Stella", afternoon: "10:00 AM – 3:00 AM" },
-      { name: "kama", morning: "12:00 PM – 3:00 AM" },
       { name: "Nina", morning: "10:00 AM – 10:00 PM" },
-      { name: "Nana", morning: "10:00 AM – 10:00 PM" },
+      { name: "Nana", morning: "10:00 AM – 3:00 AM" },
       { name: "Didi", morning: "4:00 PM – 11:00 PM" },
       { name: "Lucy", morning: "10:00 AM – 3:00 AM" }
       
@@ -1469,7 +1472,7 @@
 
   window.ROSTER_PROFILES = profiles;
   window.WEEKLY_ROSTER = {
-    dateRange: "20th Dec– 27th Dec 2026",
+    dateRange: "25th Dec– 3rd Jan 2027",
     address: "295 Liverpool Road, Ashfield NSW 2131",
     days
   };
